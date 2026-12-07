@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meetly — Team Meetings</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <a class="brand" href="#" aria-label="Meetly home"><span class="brand-mark"><span></span><span></span></span><span>Meetly</span></a>
+        <nav class="side-nav" aria-label="Main navigation">
+            <button class="nav-item active" data-section="Home"><svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M5.5 10v10h13V10M9.5 20v-6h5v6"/></svg><span>Home</span></button>
+            <button class="nav-item" data-section="Meetings"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M8 9v6M12 9v6M16 9v6"/></svg><span>Meetings</span></button>
+            <button class="nav-item" data-section="Calendar"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4M17 3v4M3 10h18"/></svg><span>Calendar</span></button>
+            <button class="nav-item" data-section="Contacts"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c.5-4 2.5-6 6-6s5.5 2 6 6M16 11a3 3 0 1 0 0-6M16 14c3 0 4.5 2 5 6"/></svg><span>Contacts</span></button>
+            <button class="nav-item" data-section="Recordings"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="13" height="14" rx="3"/><path d="m16 10 5-3v10l-5-3z"/></svg><span>Recordings</span></button>
+        </nav>
+        <div class="sidebar-bottom">
+            <button class="nav-item" data-section="Settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a8 8 0 0 0 .1-5.9l2-1.2-2-3.4-2.1 1.2a8 8 0 0 0-5-1.7V2h-4v2.1a8 8 0 0 0-5 1.7L1.3 4.6l-2 3.4 2 1.2a8 8 0 0 0 .1 5.9l-2.1 1.2 2 3.4 2.1-1.2a8 8 0 0 0 5 1.7V22h4v-2.1a8 8 0 0 0 5-1.7l2.1 1.2 2-3.4z"/></svg><span>Settings</span></button>
+            <div class="profile-mini"><div class="avatar avatar-alex">AJ</div><div><strong>Alex Johnson</strong><small>alex@meetly.co</small></div><button class="more-btn" aria-label="Profile menu">•••</button></div>
+        </div>
+    </aside>
+    <main class="workspace">
+        <header class="topbar">
+            <div><p class="eyebrow" id="today-date">Monday, 25 November</p><h1 id="page-title">Good morning, Alex</h1></div>
+            <div class="top-actions"><button class="icon-button" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button><button class="icon-button notification-button" aria-label="Notifications"><svg viewBox="0 0 24 24"><path d="M18 16H6l1.5-2v-4a4.5 4.5 0 0 1 9 0v4zM10 19h4"/></svg><span></span></button></div>
+        </header>
+        <div class="content">
+            <section class="quick-actions">
+                <button class="action-card" id="new-meeting"><span class="action-icon purple"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span><span><strong>New meeting</strong><small>Start an instant meeting</small></span><svg class="arrow" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+                <button class="action-card" id="join-meeting"><span class="action-icon blue"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3z"/></svg></span><span><strong>Join meeting</strong><small>Enter a meeting code</small></span><svg class="arrow" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+                <button class="action-card" id="schedule-meeting"><span class="action-icon orange"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4M17 3v4M3 10h18M12 14v4M10 16h4"/></svg></span><span><strong>Schedule</strong><small>Plan a future meeting</small></span><svg class="arrow" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+            </section>
+            <section class="meetings-section">
+                <div class="section-heading"><div><h2>Upcoming meetings</h2><p>Your schedule for today</p></div><button class="text-button" id="view-calendar">View calendar <span>→</span></button></div>
+                <div class="meeting-list">
+                    <article class="meeting-card" data-meeting="Weekly team sync"><div class="time-column"><strong>10:00</strong><span>AM</span></div><div class="meeting-divider"></div><div class="meeting-info"><div class="meeting-title"><span class="live-dot"></span><h3>Weekly team sync</h3></div><p>10:00 – 10:45 AM · 45 min</p><div class="attendees"><div class="avatar avatar-sarah">SM</div><div class="avatar avatar-mike">MK</div><div class="avatar avatar-lena">LN</div><div class="avatar-more">+3</div><span>Sarah, Mike and 4 others</span></div></div><button class="join-button">Join meeting</button></article>
+                    <article class="meeting-card" data-meeting="Design review"><div class="time-column"><strong>12:30</strong><span>PM</span></div><div class="meeting-divider"></div><div class="meeting-info"><div class="meeting-title"><h3>Design review</h3></div><p>12:30 – 1:15 PM · 45 min</p><div class="attendees"><div class="avatar avatar-emma">EW</div><div class="avatar avatar-noah">NB</div><div class="avatar avatar-sarah">SM</div><div class="avatar-more">+2</div><span>Emma, Noah and 3 others</span></div></div><button class="outline-button">Details</button></article>
+                    <article class="meeting-card" data-meeting="Client catch-up"><div class="time-column"><strong>3:00</strong><span>PM</span></div><div class="meeting-divider"></div><div class="meeting-info"><div class="meeting-title"><h3>Client catch-up</h3></div><p>3:00 – 3:30 PM · 30 min</p><div class="attendees"><div class="avatar avatar-mike">MK</div><div class="avatar avatar-lena">LN</div><div class="avatar-more">+1</div><span>Mike, Lena and 1 other</span></div></div><button class="outline-button">Details</button></article>
+                </div>
+            </section>
+            <section class="bottom-grid">
+                <div class="recent-panel"><div class="section-heading compact"><div><h2>Recent meetings</h2></div><button class="text-button" id="view-all">View all</button></div><div class="recent-row"><div class="recent-icon"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3z"/></svg></div><div><strong>Product planning</strong><p>Yesterday · 58 min</p></div><button>•••</button></div><div class="recent-row"><div class="recent-icon"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3z"/></svg></div><div><strong>Marketing standup</strong><p>Nov 22 · 32 min</p></div><button>•••</button></div></div>
+                <aside class="team-panel"><div class="section-heading compact"><div><h2>Team availability</h2></div><button class="text-button">Today</button></div><div class="availability"><div class="avatar avatar-sarah">SM</div><strong>Sarah Miller</strong><span class="status available">Available</span></div><div class="availability"><div class="avatar avatar-mike">MK</div><strong>Mike Kim</strong><span class="status busy">In a meeting</span></div><div class="availability"><div class="avatar avatar-lena">LN</div><strong>Lena Ortiz</strong><span class="status available">Available</span></div></aside>
+            </section>
+        </div>
+    </main>
+    <div class="modal-backdrop" id="modal-backdrop" aria-hidden="true"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="modal-close" id="modal-close" aria-label="Close">×</button><div class="modal-icon" id="modal-icon"></div><h2 id="modal-title">Join a meeting</h2><p id="modal-description">Enter the meeting code or paste an invite link.</p><form id="meeting-form"><input id="meeting-code" type="text" placeholder="Meeting code" autocomplete="off"><input id="meeting-name" type="text" placeholder="Meeting title" autocomplete="off" hidden><div class="modal-actions"><button type="button" class="outline-button" id="modal-cancel">Cancel</button><button type="submit" class="join-button" id="modal-submit">Join meeting</button></div></form></div></div>
+    <div class="toast" id="toast"><span>✓</span><p>Meeting link copied</p></div>
+    <script src="js/app.js"></script>
+</body>
+</html>
