@@ -8,7 +8,7 @@ Open `index.html` in a browser, or serve this folder with a static web server. T
 
 ## Publish with GitHub Pages
 
-A GitHub Actions workflow in `.github/workflows/pages.yml` deploys the repository root to GitHub Pages whenever a commit is pushed to `main`, or when manually started from the Actions tab. Ensure GitHub Pages is enabled for the repository with **Build and deployment → Source → GitHub Actions**. The first workflow run publishes the site at `https://omkarmaac-create.github.io/om/`.
+The GitHub Actions workflow in `.github/workflows/pages.yml` deploys the repository root whenever a commit is pushed to `main`, or when manually started from the Actions tab. In the repository's **Settings → Pages**, set **Build and deployment → Source** to **GitHub Actions**. When the deployment workflow succeeds, the site is available at [https://omkarmaac-create.github.io/om/](https://omkarmaac-create.github.io/om/).
 
 ## Demo scope
 
